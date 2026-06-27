@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Nahid — Web Developer & Systems Architect. Building next-generation digital experiences.">
+<meta name="keywords" content="Web Developer, Computer Science, Programming Hero, Bangladesh, Portfolio">
+<title>Nahid Alom · Web Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══════════════════════ LOADER ══════════════════════ -->
+<div id="loader">
+  <div class="loader-logo">Welcome To My Portfolio</div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+  <div class="loader-text">INITIALIZING PORTFOLIO...</div>
+</div>
+
+<!-- ══════════════════════ CURSOR ══════════════════════ -->
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- ══════════════════════ SCROLL PROGRESS ══════════════════════ -->
+<div id="scroll-progress"></div>
+
+<!-- ══════════════════════ VISITOR COUNTER ══════════════════════ -->
+<div id="visitor-counter">
+  <span class="vc-dot"></span>
+  <span id="visitor-count">1,247</span> visitors today
+</div>
+
+<!-- ══════════════════════ NAVBAR ══════════════════════ -->
+<nav id="navbar">
+  <div class="nav-logo">Nahid.</div>
+  <ul class="nav-links">
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button id="theme-toggle" title="Toggle theme"><i class="fas fa-moon"></i></button>
+    <a href="#contact" class="btn-hire">Hire Me</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#services">Services</a>
+  <a href="#projects">Projects</a>
+  <a href="#experience">Experience</a>
+  <a href="#testimonials">Reviews</a>
+  <a href="#blog">Blog</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- ══════════════════════ HERO ══════════════════════ -->
+<section id="home">
+  <canvas id="particles-canvas"></canvas>
+  <div class="hero-blob hero-blob-1"></div>
+  <div class="hero-blob hero-blob-2"></div>
+  <div class="hero-blob hero-blob-3"></div>
+
+  <div class="hero-content" data-reveal>
+    <div class="hero-badge">
+      <span class="hero-badge-dot"></span>
+      Web Developer · Available for hire
+    </div>
+    <h1 class="hero-name">
+      <span class="gradient-text">Nahid Alom</span>
+    </h1>
+    <div class="hero-title-row">
+      <span class="hero-role">// </span>
+      <span id="typing-text" class="hero-role"></span>
+      <span class="cursor-blink"></span>
+    </div>
+    <p class="hero-desc">
+      I build modern, responsive web applications with clean code and great user experience. Passionate about learning, problem-solving, and turning ideas into real digital products.
+    </p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn-primary">
+        <i class="fas fa-rocket"></i> View My Work
+      </a>
+      <a href="#contact" class="btn-outline">
+        <i class="fas fa-paper-plane"></i> Let's Talk
+      </a>
+      <a href="cv.html" class="btn-outline" download>
+        <i class="fas fa-download"></i> Resume
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="hero-stat-num" data-target="1">0</div>
+        <div class="hero-stat-label">Year of Learning</div>
+      </div>
+      <div>
+        <div class="hero-stat-num" data-target="15">0</div>
+        <div class="hero-stat-label">Projects Built</div>
+      </div>
+      <div>
+        <div class="hero-stat-num" data-target="10">0</div>
+        <div class="hero-stat-label">Skills Mastered</div>
+      </div>
+    </div>
+
+    <!-- Terminal -->
+    <div class="terminal-box" style="max-width:480px">
+      <div class="terminal-header">
+        <div class="terminal-dot red"></div>
+        <div class="terminal-dot yellow"></div>
+        <div class="terminal-dot green"></div>
+        <div class="terminal-title">nahid@portfolio:~</div>
+      </div>
+      <div class="terminal-body">
+        <div class="terminal-line">
+          <span class="terminal-prompt">$</span>
+          <span class="terminal-cmd">who am i</span>
+        </div>
+        <div class="terminal-output terminal-accent">Nahid — Web Developer 🇧🇩</div>
+        <div class="terminal-line" style="margin-top:8px">
+          <span class="terminal-prompt">$</span>
+          <span class="terminal-cmd">cat skills.json | grep top</span>
+        </div>
+        <div class="terminal-output">→ HTML · CSS · JavaScript · React · Node.js</div>
+        <div class="terminal-line" style="margin-top:8px">
+          <span class="terminal-prompt">$</span>
+          <span class="terminal-cmd">echo $STATUS</span>
+        </div>
+        <div class="terminal-output terminal-accent">✓ AVAILABLE · Passionate · Ship fast</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual" data-reveal data-reveal-delay="3">
+    <div class="hero-image-container">
+      <div class="hero-image-glow"></div>
+      <div class="hero-image-inner">
+        <img src="profile.jpeg" alt="Nahid" style="width:100%;height:100%;object-fit:cover;object-position:center top;" />
+      </div>
+      <div class="float-badge" style="color:#61dafb"><i class="fab fa-react" style="color:#61dafb"></i> React</div>
+      <div class="float-badge" style="color:#339933"><i class="fab fa-node-js" style="color:#339933"></i> Node.js</div>
+      <div class="float-badge"><i class="fab fa-python" style="color:#3776ab"></i> Python</div>
+      <div class="float-badge"><i class="fab fa-aws" style="color:#ff9900"></i> AWS</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════ ABOUT ══════════════════════ -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-text">
+      <div class="section-label" data-reveal>About Me</div>
+      <h2 class="section-title" data-reveal data-reveal-delay="1">
+        Building the<br><span class="gradient-text">Web</span>
+      </h2>
+      <div data-reveal data-reveal-delay="2">
+        <p>I'm Nahid, a passionate Web Developer and Computer Science student from Bangladesh. I love building responsive, modern websites that look great and work even better.</p>
+        <p>Currently studying Diploma in Computer Science and Technology, I've also completed the Programming Hero Web Development course. I enjoy turning ideas into real-world digital experiences.</p>
+        <p>When I'm not coding, I'm exploring new technologies, working on personal projects, or improving my problem-solving skills through competitive programming.</p>
+      </div>
+      <div class="about-info-grid" data-reveal data-reveal-delay="3">
+        <div class="about-info-item">
+          <div class="about-info-label">Location</div>
+          <div class="about-info-value">Bangladesh 🇧🇩</div>
+        </div>
+        <div class="about-info-item">
+          <div class="about-info-label">Availability</div>
+          <div class="about-info-value" style="color:var(--accent-4)">● Open to Work</div>
+        </div>
+        <div class="about-info-item">
+          <div class="about-info-label">Experience</div>
+          <div class="about-info-value">5+ Month</div>
+        </div>
+        <div class="about-info-item">
+          <div class="about-info-label">Timezone</div>
+          <div class="about-info-value">BST (UTC+6)</div>
+        </div>
+      </div>
+      <div style="margin-top:32px" data-reveal data-reveal-delay="4">
+        <a href="#" class="btn-primary" style="display:inline-flex;width:fit-content" download>
+          <i class="fas fa-download"></i> Download CV
+        </a>
+      </div>
+    </div>
+    <div>
+      <div class="counter-grid" data-reveal data-reveal-delay="2">
+        <div class="counter-card glass-card">
+          <div class="counter-num"><span class="counter" data-target="1">0</span><span class="counter-suffix">+</span></div>
+          <div class="counter-label">Year Learning</div>
+        </div>
+        <div class="counter-card glass-card">
+          <div class="counter-num"><span class="counter" data-target="15">0</span><span class="counter-suffix">+</span></div>
+          <div class="counter-label">Projects Built</div>
+        </div>
+        <div class="counter-card glass-card">
+          <div class="counter-num"><span class="counter" data-target="10">0</span><span class="counter-suffix">+</span></div>
+          <div class="counter-label">Skills Learned</div>
+        </div>
+        <div class="counter-card glass-card">
+          <div class="counter-num"><span class="counter" data-target="5">0</span><span class="counter-suffix">+</span></div>
+          <div class="counter-label">Certificates</div>
+        </div>
+      </div>
+
+      <div style="margin-top:48px" data-reveal data-reveal-delay="3">
+        <div class="section-label" style="margin-bottom:24px">My Journey</div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-year">Jan 2026 → Present</div>
+            <div class="timeline-title">Programming Hero</div>
+            <div class="timeline-sub">Web Developer Course </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-year">2024 → Present</div>
+            <div class="timeline-title">Diploma in Engineering</div>
+            <div class="timeline-sub">Computer Science &amp; Technology</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-year">2023</div>
+            <div class="timeline-title">SSC — Science</div>
+            <div class="timeline-sub">Adarsha High School</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════ SKILLS ══════════════════════ -->
+<section id="skills">
+  <div class="section-label" data-reveal>Technical Expertise</div>
+  <h2 class="section-title" data-reveal data-reveal-delay="1">Skills & <span class="gradient-text">Tech Stack</span></h2>
+  <p class="section-subtitle" data-reveal data-reveal-delay="2">A curated set of technologies I've mastered through years of production use and continuous learning.</p>
+
+  <div class="skill-tabs" style="margin-top:36px" data-reveal data-reveal-delay="3">
+    <button class="skill-tab active" data-tab="frontend">Frontend</button>
+    <button class="skill-tab" data-tab="backend">Backend</button>
+    <button class="skill-tab" data-tab="devops">DevOps & Cloud</button>
+    <button class="skill-tab" data-tab="tools">Tools & Stack</button>
+  </div>
+
+  <div id="tab-frontend" class="skills-panel active">
+    <div class="skills-grid">
+      <div class="skill-card glass-card">
+        <div class="skill-card-header"><div class="skill-name-row"><span class="skill-icon">⚛️</span><span class="skill-name">React.js</span></div><span class="skill-pct">96%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="96"></div></div>
+      </div>
+      <div class="skill-card glass-card">
+        <div class="skill-card-header"><div class="skill-name-row"><span class="skill-icon">💙</span><span class="skill-name">TypeScript</span></div><span class="skill-pct">94%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="94"></div></div>
+      </div>
+      <div class="skill-card glass-card">
+        <div class="skill-card-header"><div class="skill-name-row"><span class="skill-icon">🟩</span><span class="skill-name">Vue.js</span></div><span class="skill-pct">82%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+      </div>
+      <div class="skill-card glass-card">
+        <div class="skill-card-header"><div class="skill-name-row"><span class="skill-icon">🎨</span><span class="skill-name">Tailwind CSS</span></div><span class="skill-pct">98%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="98"></div></div>
+      </div>
+      <div class="skill-card glass-card">
+        <div class="skill-card-header"><div class="skill-name-row"><span class="skill-icon">▲</span><span class="skill-name">Next.js</span></div><span class="skill-pct">91%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="91"></div></div>
+      </div>
+      <div class="skill-card glass-card">
+        <div class="skill-card-header"><div class="skill-name-row"><span class="skill-icon">🎭</span><span class="skill-name">Framer Motion</span></div><span class="skill-pct">85%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="tab-backend" class="skills-panel">
+    <div class="skills-grid">
+      <div class="skill-card glass-card">
+        <div class="skill-card-header"><div class="skill-name-row"><span class="skill-icon">🟢</span><span class="skill-name">Node.js</span></div><span class="skill-pct">95%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+      </div>
+      <div class="skill-card glass-card">
+        <div class="skill-card-header"><div class="skill-name-row"><span class="skill-icon">🐍</span><span class="skill-name">Python</span></div><span class="skill-pct">90%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+      </div>
+      <div class="skill-card glass-card">
+        <div class="skill-card-header"><div class="skill-name-row"><span class="skill-icon">🗄️</span><span class="skill-name">PostgreSQL</span></div><span class="skill-pct">88%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+      </div>
+      <div class="skill-card glass-card">
+        <div class="skill-card-header"><div class="skill-name-row"><span class="skill-icon">🍃</span><span class="skill-name">MongoDB</span></div><span class="skill-pct">86%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="86"></div></div>
+      </div>
+      <div class="skill-card glass-card">
+        <div class="skill-card-header"><div class="skill-name-row"><span class="skill-icon">🔴</span><span class="skill-name">Redis</span></div><span class="skill-pct">80%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+      </div>
+      <div class="skill-card glass-card">
+        <div class="skill-card-header"><div class="skill-name-row"><span class="skill-icon">⚡</span><span class="skill-name">GraphQL</span></div><span class="skill-pct">83%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="83"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="tab-devops" class="skills-panel">
+    <div class="skills-grid">
+      <div class="skill-card glass-card">
+        <div class="skill-card-header"><div class="skill-name-row"><span class="skill-icon">🐳</span><span class="skill-name">Docker</span></div><span class="skill-pct">92%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+      </div>
+      <div class="skill-card glass-card">
+        <div class="skill-card-header"><div class="skill-name-row"><span class="skill-icon">☸️</span><span class="skill-name">Kubernetes</span></div><span class="skill-pct">75%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+      </div>
+      <div class="skill-card glass-card">
+        <div class="skill-card-header"><div class="skill-name-row"><span class="skill-icon">☁️</span><span class="skill-name">AWS</span></div><span class="skill-pct">88%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+      </div>
+      <div class="skill-card glass-card">
+        <div class="skill-card-header"><div class="skill-name-row"><span class="skill-icon">🔵</span><span class="skill-name">CI/CD Pipelines</span></div><span class="skill-pct">87%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="87"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="tab-tools" class="skills-panel">
+    <div class="tech-icons-grid">
+      <div class="tech-icon-card"><i class="fab fa-github" style="color:#fff"></i><span>GitHub</span></div>
+      <div class="tech-icon-card"><i class="fab fa-figma" style="color:#f24e1e"></i><span>Figma</span></div>
+      <div class="tech-icon-card"><i class="fab fa-jira" style="color:#0052cc"></i><span>Jira</span></div>
+      <div class="tech-icon-card"><i class="fas fa-terminal" style="color:var(--accent-4)"></i><span>Terminal</span></div>
+      <div class="tech-icon-card"><i class="fab fa-slack" style="color:#4a154b"></i><span>Slack</span></div>
+      <div class="tech-icon-card"><i class="fas fa-database" style="color:var(--accent-1)"></i><span>Prisma</span></div>
+      <div class="tech-icon-card"><i class="fas fa-cubes" style="color:#ff6b35"></i><span>Webpack</span></div>
+      <div class="tech-icon-card"><i class="fas fa-bolt" style="color:#ffd700"></i><span>Vite</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════ SERVICES ══════════════════════ -->
+<section id="services">
+  <div class="section-label" data-reveal>What I Do</div>
+  <h2 class="section-title" data-reveal data-reveal-delay="1">Premium <span class="gradient-text">Services</span></h2>
+  <p class="section-subtitle" data-reveal data-reveal-delay="2">End-to-end solutions crafted with precision, performance, and purpose.</p>
+
+  <div class="services-grid" style="margin-top:56px">
+    <div class="service-card" data-reveal data-reveal-delay="1">
+      <div class="service-icon-wrap"><i class="fas fa-layer-group"></i></div>
+      <div class="service-title">Full Stack Development</div>
+      <div class="service-desc">End-to-end web applications — from architecture design to production deployment. APIs, databases, authentication, real-time features, and everything in between.</div>
+      <div class="service-tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span></div>
+    </div>
+    <div class="service-card" data-reveal data-reveal-delay="2">
+      <div class="service-icon-wrap"><i class="fas fa-mobile-alt"></i></div>
+      <div class="service-title">Frontend Engineering</div>
+      <div class="service-desc">Pixel-perfect, performant interfaces with silky animations. I turn Figma designs into living, breathing experiences that users love to interact with.</div>
+      <div class="service-tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Tailwind</span></div>
+    </div>
+    <div class="service-card" data-reveal data-reveal-delay="3">
+      <div class="service-icon-wrap"><i class="fas fa-cloud"></i></div>
+      <div class="service-title">Cloud & DevOps</div>
+      <div class="service-desc">Scalable infrastructure on AWS, GCP, or Azure. CI/CD pipelines, containerization, auto-scaling, monitoring, and zero-downtime deployments.</div>
+      <div class="service-tags"><span class="tag">AWS</span><span class="tag">Docker</span><span class="tag">K8s</span></div>
+    </div>
+    <div class="service-card" data-reveal data-reveal-delay="1">
+      <div class="service-icon-wrap"><i class="fas fa-brain"></i></div>
+      <div class="service-title">AI Integration</div>
+      <div class="service-desc">Integrate LLMs, vector databases, and ML models into your product. Build intelligent features that learn, adapt, and delight your users.</div>
+      <div class="service-tags"><span class="tag">OpenAI</span><span class="tag">LangChain</span><span class="tag">Vector DB</span></div>
+    </div>
+    <div class="service-card" data-reveal data-reveal-delay="2">
+      <div class="service-icon-wrap"><i class="fas fa-tachometer-alt"></i></div>
+      <div class="service-title">Performance Optimization</div>
+      <div class="service-desc">Audit and optimize your existing codebase. Load time, Core Web Vitals, database queries, bundle size — I find the bottlenecks and fix them.</div>
+      <div class="service-tags"><span class="tag">Lighthouse</span><span class="tag">Profiling</span><span class="tag">Caching</span></div>
+    </div>
+    <div class="service-card" data-reveal data-reveal-delay="3">
+      <div class="service-icon-wrap"><i class="fas fa-shield-alt"></i></div>
+      <div class="service-title">Technical Consulting</div>
+      <div class="service-desc">Architecture reviews, tech stack selection, code audits, and engineering leadership. Get expert guidance before you build — or course-correct mid-flight.</div>
+      <div class="service-tags"><span class="tag">Architecture</span><span class="tag">Review</span><span class="tag">Strategy</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════ PROJECTS ══════════════════════ -->
+<section id="projects">
+  <div class="section-label" data-reveal>My Work</div>
+  <h2 class="section-title" data-reveal data-reveal-delay="1">Featured <span class="gradient-text">Projects</span></h2>
+  <p class="section-subtitle" data-reveal data-reveal-delay="2">A selection of real-world projects that showcase my range, craft, and problem-solving approach.</p>
+
+  <div class="project-filters" style="margin-top:36px" data-reveal data-reveal-delay="3">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+    <button class="filter-btn" data-filter="frontend">Frontend</button>
+    <button class="filter-btn" data-filter="backend">Backend</button>
+    <button class="filter-btn" data-filter="ai">AI/ML</button>
+  </div>
+
+  <div class="projects-grid">
+    <div class="project-card" data-category="fullstack ai" data-reveal>
+      <div class="project-thumb">
+        <div class="project-thumb-gradient"></div>
+        <span class="project-thumb-emoji">🤖</span>
+        <span class="project-featured-badge">Featured</span>
+        <div class="project-overlay">
+          <a href="#" class="project-link-btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          <a href="#" class="project-link-btn"><i class="fab fa-github"></i> GitHub</a>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-category">AI · Full Stack</div>
+        <div class="project-title">NeuralChat — AI Chat Platform</div>
+        <div class="project-desc">Production-grade AI chat platform with multi-model support, RAG, conversation memory, and team collaboration. 10k+ active users.</div>
+        <div class="project-tech"><span class="tag">Next.js</span><span class="tag">OpenAI</span><span class="tag">Postgres</span><span class="tag">Redis</span></div>
+      </div>
+    </div>
+    <div class="project-card" data-category="fullstack" data-reveal data-reveal-delay="1">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#0a1628,#1a2a4a)">
+        <div class="project-thumb-gradient"></div>
+        <span class="project-thumb-emoji">📊</span>
+        <span class="project-featured-badge">Featured</span>
+        <div class="project-overlay">
+          <a href="#" class="project-link-btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          <a href="#" class="project-link-btn"><i class="fab fa-github"></i> GitHub</a>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-category">SaaS · Analytics</div>
+        <div class="project-title">DataPulse — Real-time Analytics</div>
+        <div class="project-desc">Real-time business intelligence dashboard processing 1M+ events/day with sub-second query performance and beautiful visualizations.</div>
+        <div class="project-tech"><span class="tag">React</span><span class="tag">ClickHouse</span><span class="tag">Kafka</span><span class="tag">AWS</span></div>
+      </div>
+    </div>
+    <div class="project-card" data-category="frontend" data-reveal data-reveal-delay="2">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#0d0820,#1a0a30)">
+        <div class="project-thumb-gradient"></div>
+        <span class="project-thumb-emoji">🛍️</span>
+        <div class="project-overlay">
+          <a href="#" class="project-link-btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          <a href="#" class="project-link-btn"><i class="fab fa-github"></i> GitHub</a>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-category">E-Commerce · Frontend</div>
+        <div class="project-title">Luxe Commerce — Headless Store</div>
+        <div class="project-desc">Ultra-fast headless commerce experience with 99 Lighthouse score, 3D product previews, and a 40% conversion rate improvement.</div>
+        <div class="project-tech"><span class="tag">Next.js</span><span class="tag">Shopify</span><span class="tag">Three.js</span></div>
+      </div>
+    </div>
+    <div class="project-card" data-category="backend" data-reveal>
+      <div class="project-thumb" style="background:linear-gradient(135deg,#001a0d,#003320)">
+        <div class="project-thumb-gradient"></div>
+        <span class="project-thumb-emoji">⚡</span>
+        <div class="project-overlay">
+          <a href="#" class="project-link-btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          <a href="#" class="project-link-btn"><i class="fab fa-github"></i> GitHub</a>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-category">Backend · API</div>
+        <div class="project-title">FastGate — API Gateway</div>
+        <div class="project-desc">High-performance API gateway with rate limiting, auth, caching, and real-time monitoring. Handles 50k req/s with sub-5ms latency.</div>
+        <div class="project-tech"><span class="tag">Node.js</span><span class="tag">Redis</span><span class="tag">Docker</span></div>
+      </div>
+    </div>
+    <div class="project-card" data-category="ai" data-reveal data-reveal-delay="1">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#1a0a00,#3a1500)">
+        <div class="project-thumb-gradient"></div>
+        <span class="project-thumb-emoji">🧠</span>
+        <div class="project-overlay">
+          <a href="#" class="project-link-btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          <a href="#" class="project-link-btn"><i class="fab fa-github"></i> GitHub</a>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-category">AI · Python</div>
+        <div class="project-title">DocMind — Document AI</div>
+        <div class="project-desc">Intelligent document processing with semantic search, auto-summarization, and multi-lingual support powered by custom fine-tuned models.</div>
+        <div class="project-tech"><span class="tag">Python</span><span class="tag">LangChain</span><span class="tag">Pinecone</span></div>
+      </div>
+    </div>
+    <div class="project-card" data-category="fullstack" data-reveal data-reveal-delay="2">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#0a0a20,#141428)">
+        <div class="project-thumb-gradient"></div>
+        <span class="project-thumb-emoji">🎯</span>
+        <div class="project-overlay">
+          <a href="#" class="project-link-btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          <a href="#" class="project-link-btn"><i class="fab fa-github"></i> GitHub</a>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-category">SaaS · Full Stack</div>
+        <div class="project-title">Taskflow — PM Platform</div>
+        <div class="project-desc">Collaborative project management platform with real-time sync, kanban boards, time tracking, and team analytics. 5k+ teams using it daily.</div>
+        <div class="project-tech"><span class="tag">React</span><span class="tag">Supabase</span><span class="tag">Socket.io</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════ EXPERIENCE & EDUCATION ══════════════════════ -->
+<section id="experience">
+  <div class="section-label" data-reveal>Background</div>
+  <h2 class="section-title" data-reveal data-reveal-delay="1">Experience & <span class="gradient-text">Education</span></h2>
+
+  <div class="exp-grid" style="margin-top:64px">
+    <div>
+      <!-- <div class="section-label" style="margin-bottom:32px" data-reveal>Work Experience</div>
+      <div class="exp-timeline">
+        <div class="exp-item" data-reveal>
+          <div class="exp-dot current"></div>
+          <div class="exp-period">2024 — Present</div>
+          <div class="exp-role">Lead Software Engineer</div>
+          <div class="exp-company">NexaTech Solutions · San Francisco, CA</div>
+          <ul class="exp-achievements">
+            <li>Architected microservices platform serving 2M+ users</li>
+            <li>Led team of 8 engineers, reduced deploy time by 70%</li>
+            <li>Implemented ML-powered recommendation engine (+35% engagement)</li>
+          </ul>
+        </div>
+        <div class="exp-item" data-reveal data-reveal-delay="1">
+          <div class="exp-dot"></div>
+          <div class="exp-period">2021 — 2024</div>
+          <div class="exp-role">Senior Full Stack Engineer</div>
+          <div class="exp-company">DataFlow Inc · Remote</div>
+          <ul class="exp-achievements">
+            <li>Built real-time analytics engine (1B+ events/month)</li>
+            <li>Reduced infrastructure costs by $200k/year</li>
+            <li>Mentored 5 junior engineers, established code review culture</li>
+          </ul>
+        </div> -->
+        <!-- <div class="exp-item" data-reveal data-reveal-delay="2">
+          <div class="exp-dot"></div>
+          <div class="exp-period">2018 — 2021</div>
+          <div class="exp-role">Full Stack Developer</div>
+          <div class="exp-company">Freelance & Contract Work</div>
+          <ul class="exp-achievements">
+            <li>Delivered 40+ projects across e-commerce, fintech, healthcare</li>
+            <li>Maintained 5-star rating across 30+ client reviews</li>
+            <li>Built SaaS products generating $500k+ ARR for clients</li>
+          </ul>
+        </div>
+      </div>
+    </div> -->
+
+    <div>
+      <div class="section-label" style="margin-bottom:32px" data-reveal>Education & Certifications</div>
+      <div data-reveal data-reveal-delay="1">
+        <div class="cert-card glass-card" style="margin-bottom:16px">
+          <div class="cert-issuer">🏫 Secondary Education</div>
+          <div class="cert-name">SSC — Science Group</div>
+          <div class="cert-year">2023 · Adarsha High School</div>
+        </div>
+        <div class="cert-card glass-card" style="margin-bottom:16px">
+          <div class="cert-issuer" style="color:var(--accent-1)">🎓 Diploma</div>
+          <div class="cert-name">Diploma in Engineering — Computer Science &amp; Technology</div>
+          <div class="cert-year">2024 → Present · Currently Studying · Sylhet Polytechnic Institute</div>
+        </div>
+        <div class="cert-card glass-card" style="margin-bottom:16px">
+          <div class="cert-issuer" style="color:var(--accent-4)">💻 Programming Hero</div>
+          <div class="cert-name"> Web Development Course</div>
+          <div class="cert-year">Started: 1 January 2026 · Currently Learning</div>
+        </div>
+        <!-- <div class="cert-card glass-card">
+          <div class="cert-issuer" style="color:#ff6b35">🌐  Learning</div>
+          <div class="cert-name">HTML, CSS, JavaScript, React, Node.js</div>
+          <div class="cert-year">2024 → Ongoing · Programing Hero</div>
+        </div> -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════ GITHUB STATS ══════════════════════ -->
+<section id="github">
+  <div class="section-label" data-reveal>Open Source</div>
+  <h2 class="section-title" data-reveal data-reveal-delay="1">GitHub & <span class="gradient-text-green">Coding Stats</span></h2>
+
+  <div class="github-grid" data-reveal data-reveal-delay="2">
+    <div class="github-stat-card glass-card">
+      <div class="github-stat-num">180</div>
+      <div class="github-stat-label">Contributions (2024)</div>
+    </div>
+    <div class="github-stat-card glass-card">
+      <div class="github-stat-num">42</div>
+      <div class="github-stat-label">Stars Earned</div>
+    </div>
+    <div class="github-stat-card glass-card">
+      <div class="github-stat-num">18</div>
+      <div class="github-stat-label">Repositories</div>
+    </div>
+    <div class="github-stat-card glass-card">
+      <div class="github-stat-num">35</div>
+      <div class="github-stat-label">PRs Merged</div>
+    </div>
+  </div>
+
+  <!-- Contribution Graph -->
+  <div class="github-bar-chart" data-reveal data-reveal-delay="3">
+    <div class="section-label" style="margin-bottom:12px">Contribution Activity — 2024</div>
+    <div class="contribution-grid" id="contrib-grid"></div>
+  </div>
+
+  <!-- Platform Badges -->
+  <div class="platform-badges" data-reveal data-reveal-delay="4">
+    <div class="platform-badge">
+      <span class="platform-badge-icon">🏆</span>
+      <div class="platform-badge-info">
+        <strong>LeetCode</strong>
+        <span>120+ problems solved</span>
+      </div>
+    </div>
+    <div class="platform-badge">
+      <span class="platform-badge-icon">⭐</span>
+      <div class="platform-badge-info">
+        <strong>HackerRank</strong>
+        <span>Problem Solving Badge</span>
+      </div>
+    </div>
+    <div class="platform-badge">
+      <span class="platform-badge-icon">🥇</span>
+      <div class="platform-badge-info">
+        <strong>Codeforces</strong>
+        <span>Rated Coder</span>
+      </div>
+    </div>
+    <div class="platform-badge">
+      <span class="platform-badge-icon">📦</span>
+      <div class="platform-badge-info">
+        <strong>npm</strong>
+        <span>3 projects published</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════ TESTIMONIALS ══════════════════════ -->
+<section id="testimonials">
+  <div class="section-label" data-reveal>Social Proof</div>
+  <h2 class="section-title" data-reveal data-reveal-delay="1">What Clients <span class="gradient-text-warm">Say</span></h2>
+
+  <div class="testimonials-slider" style="margin-top:56px" data-reveal data-reveal-delay="2">
+    <div style="overflow:hidden">
+      <div class="testimonials-track" id="testimonials-track">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-quote">"</div>
+          <div class="testimonial-text">Nexa delivered our SaaS platform 2 weeks ahead of schedule. The code quality is exceptional — clean, well-documented, and infinitely scalable. He's the kind of engineer who makes the whole team better.</div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">S</div>
+            <div>
+              <div class="testimonial-name">Sarah Mitchell</div>
+              <div class="testimonial-role">CTO · NovaSaaS Inc</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-quote">"</div>
+          <div class="testimonial-text">Working with Alex was transformative. He redesigned our architecture, improved performance by 10x, and taught my team best practices along the way. A rare combination of technical excellence and communication skills.</div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">M</div>
+            <div>
+              <div class="testimonial-name">Marcus Johnson</div>
+              <div class="testimonial-role">Founder · DataEdge</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-quote">"</div>
+          <div class="testimonial-text">Nexa built our entire e-commerce platform from scratch. The attention to detail is remarkable — animations are buttery smooth, the checkout flow is flawless, and conversion rates jumped 45%. Highly recommend.</div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">L</div>
+            <div>
+              <div class="testimonial-name">Lisa Park</div>
+              <div class="testimonial-role">CEO · Luxe Retail Co</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-quote">"</div>
+          <div class="testimonial-text">Hired Alex for a 3-month contract and ended up extending for a year. His ability to understand business requirements and translate them into elegant technical solutions is unmatched. The real deal.</div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">D</div>
+            <div>
+              <div class="testimonial-name">Daniel Torres</div>
+              <div class="testimonial-role">VP Eng · FinFlow</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-quote">"</div>
+          <div class="testimonial-text">Nexa integrated AI features into our product in record time. The RAG implementation, the UI, the performance — everything was top-notch. Our users love it and our retention improved dramatically.</div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">A</div>
+            <div>
+              <div class="testimonial-name">Aisha Kumar</div>
+              <div class="testimonial-role">Product Lead · AIForge</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slider-controls">
+      <button class="slider-btn" id="prev-btn"><i class="fas fa-arrow-left"></i></button>
+      <div class="slider-dots" id="slider-dots"></div>
+      <button class="slider-btn" id="next-btn"><i class="fas fa-arrow-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════ BLOG ══════════════════════ -->
+<section id="blog">
+  <div class="section-label" data-reveal>Writing</div>
+  <h2 class="section-title" data-reveal data-reveal-delay="1">Latest <span class="gradient-text">Articles</span></h2>
+  <p class="section-subtitle" data-reveal data-reveal-delay="2">Deep dives, tutorials, and engineering insights from the trenches.</p>
+
+  <div class="blog-grid" style="margin-top:56px">
+    <div class="blog-card" data-reveal>
+      <div class="blog-thumb">🏗️</div>
+      <div class="blog-body">
+        <div class="blog-meta">
+          <span class="blog-category">Architecture</span>
+          <span class="blog-date">May 12, 2026</span>
+        </div>
+        <div class="blog-title">Building Scalable Microservices with Node.js and Kubernetes</div>
+        <div class="blog-excerpt">A deep dive into patterns for designing resilient, observable microservices that can scale to millions of users without breaking a sweat.</div>
+        <a href="#" class="blog-read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="blog-card" data-reveal data-reveal-delay="1">
+      <div class="blog-thumb">⚡</div>
+      <div class="blog-body">
+        <div class="blog-meta">
+          <span class="blog-category">Performance</span>
+          <span class="blog-date">Apr 20, 2026</span>
+        </div>
+        <div class="blog-title">The Ultimate Guide to React Performance in 2026</div>
+        <div class="blog-excerpt">From React Compiler to granular memoization — every technique you need to build React apps that feel impossibly fast.</div>
+        <a href="#" class="blog-read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="blog-card" data-reveal data-reveal-delay="2">
+      <div class="blog-thumb">🤖</div>
+      <div class="blog-body">
+        <div class="blog-meta">
+          <span class="blog-category">AI / LLMs</span>
+          <span class="blog-date">Apr 10, 2026</span>
+        </div>
+        <div class="blog-title">RAG in Production: Lessons from Building at Scale</div>
+        <div class="blog-excerpt">What nobody tells you about production RAG systems — chunking strategies, reranking, hallucination control, and making it actually work for real users.</div>
+        <a href="#" class="blog-read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════ CONTACT ══════════════════════ -->
+<section id="contact">
+  <div class="section-label" data-reveal>Get In Touch</div>
+  <h2 class="section-title" data-reveal data-reveal-delay="1">Let's Build Something <span class="gradient-text">Great</span></h2>
+
+  <div class="contact-grid" style="margin-top:64px">
+    <div class="contact-info" data-reveal>
+      <p>Whether you have a project in mind, an open role, or just want to connect — my inbox is always open. I typically respond within 24 hours.</p>
+      <div class="contact-methods">
+        <a href="mailto:alex@example.com" class="contact-method">
+          <div class="contact-method-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <div class="contact-method-label">Email</div>
+            <div class="contact-method-value">nahidalom11996@gmail.com</div>
+          </div>
+        </a>
+        <a href="tel:+14155551234" class="contact-method">
+          <div class="contact-method-icon"><i class="fas fa-phone"></i></div>
+          <div>
+            <div class="contact-method-label">Phone</div>
+            <div class="contact-method-value">+880 1711996750</div>
+          </div>
+        </a>
+        <div class="contact-method">
+          <div class="contact-method-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <div class="contact-method-label">Location</div>
+            <div class="contact-method-value">Technical Road, Sylhet, Bangladesh</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="social-links">
+        <a href="https://share.google/eaJPU6P6A9jAreq4T" class="social-link" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/nahid-alom-a60a44410" class="social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.facebook.com/profile.php?id=61576187131005" class="social-link" title="Twitter"><i class="fab fa-facebook"></i></a>
+        <a href="#" class="social-link" title="Dev.to"><i class="fab fa-dev"></i></a>
+        <a href="#" class="social-link" title="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+      <a href="https://wa.me/qr/VSQMBBRTXCSUA1" class="whatsapp-btn">
+        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+      </a>
+    </div>
+
+    <div data-reveal data-reveal-delay="2">
+      <div class="contact-form" id="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-input" placeholder="Nahid Alom">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email Address</label>
+            <input type="email" class="form-input" placeholder="nahidalom11996@gmail.com">
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Subject</label>
+          <input type="text" class="form-input" placeholder="Project inquiry, job offer, collaboration...">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Budget Range</label>
+          <select class="form-input" style="appearance:none">
+            <option value="">Select budget range</option>
+            <option>$1k – $5k</option>
+            <option>$5k – $15k</option>
+            <option>$15k – $50k</option>
+            <option>$50k+</option>
+            <option>Full-time / Contract</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Message</label>
+          <textarea class="form-textarea" placeholder="Tell me about your project, timeline, and what you're looking for..."></textarea>
+        </div>
+        <button class="btn-send" onclick="handleFormSubmit()">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+      </div>
+      <div id="form-success" style="display:none; padding:32px; text-align:center; border-radius:16px; background:rgba(0,255,157,0.08); border:1px solid rgba(0,255,157,0.2)">
+        <div style="font-size:3rem;margin-bottom:16px">✅</div>
+        <div style="font-family:var(--font-display);font-size:1.2rem;font-weight:700;margin-bottom:8px">Message Sent!</div>
+        <div style="color:var(--text-secondary);font-size:0.9rem">I'll get back to you within 24 hours.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════ FOOTER ══════════════════════ -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-name">Nahid Alom</div>
+      <div class="footer-brand-desc">Web Developer from Bangladesh, passionate about building modern websites. Currently studying CST and growing every day.</div>
+      <div class="social-links">
+        <a href="https://share.google/eaJPU6P6A9jAreq4T" class="social-link"><i class="fab fa-github"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.facebook.com/profile.php?id=61576187131005" class="social-link"><i class="fab fa-facebook"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-dev"></i></a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Navigation</div>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#blog">Blog</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Services</div>
+      <ul class="footer-links">
+        <li><a href="#services">Full Stack Dev</a></li>
+        <li><a href="#services">Frontend Eng</a></li>
+        <li><a href="#services">Cloud & DevOps</a></li>
+        <li><a href="#services">AI Integration</a></li>
+        <li><a href="#services">Consulting</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contact</div>
+      <ul class="footer-links">
+        <li><a href="mailto:nahidalom@gmail.com">nahidalom11996@gmail.com</a></li>
+        <li><a href="tel:+14155551234">+880 1711996750</a></li>
+        <li><a href="https://www.linkedin.com/in/nahid-alom-a60a44410">LinkedIn</a></li>
+        <li><a href="#">GitHub</a></li>
+        <li><a href="#">Twitter / X</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 Nahid Alom· Designed & Built with <span class="footer-heart">♥</span> · All rights reserved</span>
+    <span class="footer-copy">Open to Work · Bangladesh 🇧🇩</span>
+  </div>
+</footer>
+
+<!-- ══════════════════════ BACK TO TOP ══════════════════════ -->
+<button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- ══════════════════════ AI CHAT WIDGET ══════════════════════ -->
+<div id="chat-widget">
+  <div class="chat-popup" id="chat-popup">
+    <div class="chat-header">
+      <div class="chat-avatar">🤖</div>
+      <div>
+        <div class="chat-header-name">Alex's Assistant</div>
+        <div class="chat-header-status"><span class="chat-header-dot"></span> Online · Usually replies instantly</div>
+      </div>
+    </div>
+    <div class="chat-messages" id="chat-messages">
+      <div class="chat-msg bot">👋 Hi! I'm Nahid's AI assistant. Ask me anything about his work, availability, or pricing!</div>
+    </div>
+    <div class="chat-input-row">
+      <input type="text" class="chat-input" id="chat-input" placeholder="Type a message..." onkeypress="handleChatKey(event)">
+      <button class="chat-send" onclick="sendChat()"><i class="fas fa-paper-plane"></i></button>
+    </div>
+  </div>
+  <button class="chat-btn" onclick="toggleChat()" title="Chat with AI assistant">
+    <i class="fas fa-comment-dots"></i>
+  </button>
+</div>
+
+<!-- ════════════════════════════════════════
+   JAVASCRIPT
+════════════════════════════════════════ -->
+<script src="script.js"></script>
+</body>
+</html>

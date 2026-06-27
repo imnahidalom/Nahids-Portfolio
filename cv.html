@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nahid Alom CV</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f1f5f9;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:30px;
+    }
+
+    .cv-container{
+      width:900px;
+      background:#fff;
+      display:grid;
+      grid-template-columns:300px 1fr;
+      border-radius:15px;
+      overflow:hidden;
+      box-shadow:0 0 20px rgba(0,0,0,0.1);
+    }
+
+    /* LEFT SIDE */
+
+    .left{
+      background:#0f172a;
+      color:white;
+      padding:30px;
+      text-align:center;
+    }
+
+    .profile-img{
+      width:160px;
+      height:160px;
+      border-radius:50%;
+      object-fit:cover;
+      border:5px solid white;
+      margin-bottom:20px;
+    }
+
+    .left h1{
+      font-size:28px;
+      margin-bottom:5px;
+    }
+
+    .role{
+      color:#38bdf8;
+      margin-bottom:25px;
+    }
+
+    .section{
+      margin-top:30px;
+      text-align:left;
+    }
+
+    .section h2{
+      font-size:20px;
+      margin-bottom:10px;
+      border-bottom:2px solid #38bdf8;
+      display:inline-block;
+      padding-bottom:5px;
+    }
+
+    .section ul{
+      list-style:none;
+      margin-top:10px;
+    }
+
+    .section ul li{
+      margin-bottom:10px;
+      color:#e2e8f0;
+    }
+
+    /* RIGHT SIDE */
+
+    .right{
+      padding:40px;
+    }
+
+    .right h1{
+      font-size:38px;
+      color:#0f172a;
+      margin-bottom:5px;
+    }
+
+    .right .title{
+      color:#2563eb;
+      font-size:20px;
+      margin-bottom:25px;
+    }
+
+    .about{
+      color:#475569;
+      line-height:1.8;
+      margin-bottom:35px;
+    }
+
+    .right-section{
+      margin-bottom:35px;
+    }
+
+    .right-section h2{
+      color:#0f172a;
+      margin-bottom:20px;
+      border-left:5px solid #2563eb;
+      padding-left:10px;
+    }
+
+    .box{
+      margin-bottom:20px;
+    }
+
+    .box h3{
+      color:#1e293b;
+      margin-bottom:5px;
+    }
+
+    .box span{
+      color:#64748b;
+      font-size:14px;
+    }
+
+    .box p{
+      margin-top:8px;
+      color:#475569;
+      line-height:1.6;
+    }
+
+    .btn{
+      padding:12px 25px;
+      background:#2563eb;
+      color:white;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      font-size:16px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#1d4ed8;
+    }
+
+    @media(max-width:768px){
+
+      .cv-container{
+        grid-template-columns:1fr;
+      }
+
+      .right{
+        padding:25px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- ✅ id="cv" যোগ করা হয়েছে -->
+  <div class="cv-container" id="cv">
+
+    <!-- LEFT SIDE -->
+
+    <div class="left">
+
+      <img src="profile.jpeg" class="profile-img" alt="Profile" crossorigin="anonymous">
+
+      <h1>Nahid Alom</h1>
+      <p class="role">Web Developer</p>
+
+      <!-- CONTACT -->
+
+      <div class="section">
+        <h2>Contact</h2>
+
+        <ul>
+          <li>📞 +8801711996750</li>
+          <li>✉️ nahidalom11996@gmail.com</li>
+          <li>📍 Technical Road, Sylhet, Bangladesh</li>
+        </ul>
+      </div>
+
+      <!-- SKILLS -->
+
+      <div class="section">
+        <h2>Skills</h2>
+
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Python</li>
+          <li>React.js</li>
+          <li>Node.js</li>
+          <li>MongoDB</li>
+          <li>Responsive Design</li>
+        </ul>
+      </div>
+
+      <!-- LANGUAGES -->
+
+      <div class="section">
+        <h2>Languages</h2>
+
+        <ul>
+          <li>Bangla</li>
+          <li>English</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+
+    <div class="right">
+
+      <h1>Nahid Alom</h1>
+      <div class="title">Front-End Web Developer</div>
+
+      <!-- ABOUT -->
+
+      <div class="about">
+        I am a passionate web developer and diploma engineering student.
+        I love creating modern and responsive websites using HTML, CSS
+        and JavaScript. Currently learning advanced web development
+        from Programming Hero.
+      </div>
+
+      <!-- EDUCATION -->
+
+      <div class="right-section">
+
+        <h2>Education</h2>
+
+        <div class="box">
+          <h3>SSC - Science</h3>
+          <span>2023 | Adarsha High School</span>
+          <p>Completed Secondary School Certificate (SSC) from Science group.</p>
+        </div>
+
+        <div class="box">
+          <h3>Diploma In Engineering</h3>
+          <span>Computer Science And Technology | 2024 - Currently Studying</span>
+          <p>Studying at Sylhet Polytechnic Institute.</p>
+        </div>
+
+        <div class="box">
+          <h3>Web Development Course</h3>
+          <span>Programming Hero | Started: 1 January 2026</span>
+          <p>Currently learning Web Development and modern programming languages.</p>
+        </div>
+
+      </div>
+
+      <!-- EXPERIENCE -->
+
+      <div class="right-section">
+
+        <h2>Experience</h2>
+
+        <div class="box">
+          <h3>Front-End Web Development</h3>
+          <span>Beginner Level Developer</span>
+          <p>Creating responsive websites and practicing modern web languages.</p>
+        </div>
+
+      </div>
+
+      <!-- PROJECTS -->
+
+      <div class="right-section">
+
+        <h2>Projects</h2>
+
+        <div class="box">
+          <h3>Grocery Shop Billing System</h3>
+          <p>A smart billing system project using HTML, CSS, JavaScript and Local Storage.</p>
+        </div>
+
+      </div>
+
+      <!-- BUTTON -->
+
+      <button class="btn" onclick="downloadCV()">
+        Download CV
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- ✅ html2pdf Library CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+  <script>
+
+    function downloadCV() {
+
+      const element = document.getElementById("cv"); // ✅ এখন সঠিকভাবে element পাবে
+
+      const options = {
+        margin: 0.5,
+        filename: 'Nahid_Alom_CV.pdf',
+        image: { type: 'jpeg', quality: 1 },
+        html2canvas: {
+          scale: 2,
+          useCORS: true,
+          allowTaint: true
+        },
+        jsPDF: {
+          unit: 'in',
+          format: 'a4',
+          orientation: 'portrait'
+        }
+      };
+
+      html2pdf().set(options).from(element).save();
+
+    }
+
+  </script>
+
+</body>
+</html>
